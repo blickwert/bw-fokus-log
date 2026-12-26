@@ -119,6 +119,7 @@
 
 /* Einstellungen & Text */
 .fl-setting { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.fl-setting > :last-child { flex: none; white-space: nowrap; }
 .fl-setting input { width: 72px; min-height: 44px; padding: 0 10px; border: 1px solid #C5CDD5; border-radius: 10px; text-align: right; }
 .fl-dark { background: var(--fl-dark); border-color: var(--fl-dark); color: #FFFFFF; }
 .fokus-log .fl-dark h3 { color: #FFFFFF; }
@@ -160,4 +161,16 @@
 	.fokus-log { padding: 14px; }
 	.fl-card { padding: 16px; }
 	.fl-quote { padding-left: 16px; }
+}
+
+/* Eigene Ansicht ohne Theme (class-fokus-log-standalone.php): die App füllt den Bildschirm. */
+.fokus-log-only { margin: 0; background: #F2F4F6; }
+.fokus-log-only .fokus-log {
+	margin: 0 auto; border-radius: 0; min-height: 100vh;
+	padding: max(24px, env(safe-area-inset-top, 0px)) max(24px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(24px, env(safe-area-inset-left, 0px));
+}
+@media (max-width: 600px) {
+	.fokus-log-only .fokus-log {
+		padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+	}
 }

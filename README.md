@@ -29,7 +29,7 @@ Ein einfacher Tagesplaner gegen Aufschieben: Du schreibst den Plan als Textliste
 ## Installation
 
 **Variante A – ZIP (am einfachsten)**
-1. `fokus-log-1.0.1.zip` herunterladen.
+1. `fokus-log-1.1.0.zip` herunterladen.
 2. WordPress-Backend → *Plugins → Installieren → Plugin hochladen* → ZIP auswählen → *Jetzt installieren* → *Aktivieren*.
 
 **Variante B – aus dem Repo**
@@ -48,7 +48,9 @@ Beim Aktivieren wird die Tabelle `wp_fokus_log_days` angelegt.
   ```
   [fokus_log]
   ```
-  Wer nicht angemeldet ist, sieht nur einen Login-Link.
+  Steht sonst nichts auf der Seite, erscheint die App allein: ohne Kopf- und Fußbereich des Themes und ohne Admin-Leiste. Wer nicht angemeldet ist, kommt gleich zur Anmeldung und danach zurück.
+  Am Smartphone im Browser *Zum Startbildschirm hinzufügen* wählen, dann öffnet sie sich wie eine App.
+  Steht weiterer Inhalt auf der Seite, bleibt die App im Theme eingebettet, und Besucher sehen nur einen Login-Link.
 - **Sprüche anpassen**: *Einstellungen → Fokus-Log*. Ein Spruch pro Zeile. Platzhalter: `{t}` = To-do, `{d}` = Dauer, `{n}` = erledigt, `{total}` = gesamt.
 - Tastenkürzel im Plan-Editor: **Strg/Cmd + Enter** = Plan übernehmen.
 
@@ -79,10 +81,12 @@ fokus-log/
 │   ├── class-fokus-log-store.php      Tabelle, Text-Parser, Speichern, Verlauf
 │   ├── class-fokus-log-rest.php       REST-API /wp-json/fokus-log/v1/…
 │   ├── class-fokus-log-settings.php   Einstellungen → Fokus-Log (Pause, Sprüche)
-│   └── class-fokus-log-app.php        Menüpunkt + Shortcode, lädt die App
+│   ├── class-fokus-log-app.php        Menüpunkt + Shortcode, lädt die App
+│   └── class-fokus-log-standalone.php Eigene Ansicht ohne Theme, Manifest für den Startbildschirm
 ├── assets/
 │   ├── app.js                         Die App (reines JavaScript, kein Build)
-│   └── app.css                        Styles (Systemschriften, keine externen Fonts)
+│   ├── app.css                        Styles (Systemschriften, keine externen Fonts)
+│   └── icon-192.png, icon-512.png     Symbol für den Startbildschirm
 ├── bin/build-zip.sh                   Baut die installierbare ZIP-Datei
 ├── readme.txt                         WordPress-Readme
 └── README.md

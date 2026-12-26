@@ -4,7 +4,7 @@ Tags: todo, timer, productivity, focus, tracker
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,10 @@ Gespeichert wird als Text im Format „- To-do {start|ende|dauer}“, die Dauer 
 3. Sprüche und Standard-Pause unter Einstellungen → Fokus-Log anpassen.
 
 == Changelog ==
+
+= 1.1.0 =
+* Eigene Ansicht: Eine Seite nur mit [fokus_log] zeigt die App ohne Theme und Admin-Leiste und lässt sich zum Startbildschirm hinzufügen.
+* Nicht angemeldet: Die Seite führt gleich zur Anmeldung und danach zurück.
 
 = 1.0.1 =
 * Kein Datenverlust mehr zwischen Geräten: Revision je Speicherung, die lokale Kopie überschreibt keinen neueren Stand vom Server.
